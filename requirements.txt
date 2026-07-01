@@ -1,0 +1,8 @@
+streamlit
+librosa
+sentence-transformers
+SpeechRecognition
+reportlab
+matplotlib
+numpy
+soundfile

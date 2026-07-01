@@ -1,0 +1,26 @@
+{
+  "Machine Learning": {
+    "title": "Machine Learning",
+    "description": "A subset of artificial intelligence focused on building systems that learn from data and improve performance over time without explicit programming.",
+    "definition": "Machine learning is a subfield of artificial intelligence that involves training algorithms on data so they can learn patterns and make predictions or decisions without being explicitly programmed. It involves concepts like supervised learning, unsupervised learning, reinforcement learning, datasets, models, features, training, testing, overfitting, neural networks, and optimization techniques to improve accuracy over time.",
+    "keywords": ["supervised", "unsupervised", "reinforcement", "data", "algorithm", "model", "training", "prediction", "patterns", "overfitting", "neural networks"]
+  },
+  "Cloud Computing": {
+    "title": "Cloud Computing",
+    "description": "The on-demand delivery of IT resources (computing power, storage, databases) over the internet with pay-as-you-go pricing.",
+    "definition": "Cloud computing is the on-demand delivery of computing services, including servers, storage, databases, networking, software, and analytics, over the internet. Instead of buying and maintaining physical data centers, businesses access technology services on a pay-as-you-go basis. Key models include Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS), and deployment styles like public, private, and hybrid cloud.",
+    "keywords": ["on-demand", "internet", "servers", "storage", "databases", "pay-as-you-go", "iaas", "paas", "saas", "hybrid", "public", "private"]
+  },
+  "Database Management Systems": {
+    "title": "Database Management Systems",
+    "description": "Software systems used to store, retrieve, define, and manage data in databases systematically.",
+    "definition": "A Database Management System (DBMS) is software designed to manage databases, providing systematic ways to create, retrieve, update, delete, and manage data. It ensures data integrity, security, concurrency control, and recovery. Common types include Relational DBMS (RDBMS) which use SQL, tables, primary keys, and foreign keys, and NoSQL databases which store unstructured or semi-structured data like documents, key-value pairs, or graphs.",
+    "keywords": ["dbms", "sql", "relational", "nosql", "tables", "integrity", "query", "primary key", "foreign key", "concurrency", "schema"]
+  },
+  "Artificial Intelligence": {
+    "title": "Artificial Intelligence",
+    "description": "The simulation of human intelligence processes by machines, especially computer systems.",
+    "definition": "Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions. It spans a wide range of subfields, including machine learning, deep learning, natural language processing (NLP), computer vision, robotics, cognitive computing, and expert systems, aiming to perform tasks like reasoning, problem-solving, perception, and decision making.",
+    "keywords": ["intelligence", "mimic", "human", "nlp", "computer vision", "reasoning", "problem-solving", "deep learning", "robotics", "algorithms"]
+  }
+}

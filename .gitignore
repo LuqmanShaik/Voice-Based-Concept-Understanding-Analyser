@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local reports & temp files
+reports/
+temp_recording.wav
+*.pdf
+
+# VS Code files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
