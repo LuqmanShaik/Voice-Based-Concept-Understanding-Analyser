@@ -28,7 +28,7 @@ Follow these steps exactly to get the application running on your Windows comput
 ### Step 3: Navigate to the Project Folder
 Use the `cd` (Change Directory) command to navigate into the folder where this project is saved:
 ```cmd
-cd "C:\Users\satvi\.gemini\antigravity\scratch\vbcua_app"
+cd "C:\Users\tangu\Project\antigravity\scratch\vbcua_app"
 ```
 
 ### Step 4: Create a Virtual Environment (Recommended)
